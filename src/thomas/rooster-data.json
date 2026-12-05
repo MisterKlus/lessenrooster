@@ -1,24 +1,7 @@
 {
  "updated": "2026-11-28T08:54:49.319Z",
  "extraSubjects": [],
- "changes": [
-  {
-   "kind": "changed",
-   "date": "2026-12-07",
-   "key": "reken2",
-   "start": "09:30",
-   "end": "10:30",
-   "room": "DH.z2v02.26",
-   "old": "DE208",
-   "was": {
-    "start": "09:30",
-    "end": "10:30",
-    "room": "DH.z3v01.07",
-    "old": "DF107"
-   },
-   "detected": "2026-11-28T08:54:49.318Z"
-  }
- ],
+ "changes": [],
  "lessons": [
   {
    "date": "2026-09-28",
