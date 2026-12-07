@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19T08:47:56.312Z",
+ "updated": "2026-12-07T09:50:17.922Z",
  "extraSubjects": [],
  "changes": [],
  "lessons": [
@@ -992,6 +992,87 @@
    "room": "DH.z1v01.05",
    "old": "DB105",
    "teacher": "Gerits Liesanne"
+  },
+  {
+   "date": "2027-01-04",
+   "start": "08:30",
+   "end": "10:30",
+   "key": "pm",
+   "room": "DH.z1v01.04",
+   "old": "DB107",
+   "teacher": "Castermans Jan"
+  },
+  {
+   "date": "2027-01-04",
+   "start": "10:45",
+   "end": "12:45",
+   "key": "web",
+   "room": "DH.z1v02.11",
+   "old": "DB211",
+   "teacher": "Beuls Jasper"
+  },
+  {
+   "date": "2027-01-04",
+   "start": "13:45",
+   "end": "15:45",
+   "key": "data",
+   "room": "DH.z1v01.07",
+   "old": "DB102",
+   "teacher": "Bloemen Koen"
+  },
+  {
+   "date": "2027-01-06",
+   "start": "08:30",
+   "end": "10:30",
+   "key": "cs",
+   "room": "DH.z1v01.04",
+   "old": "DB107",
+   "teacher": "De Puydt Sander"
+  },
+  {
+   "date": "2027-01-06",
+   "start": "10:45",
+   "end": "11:45",
+   "key": "cs",
+   "room": "DH.z1v01.04",
+   "old": "DB107",
+   "teacher": "De Puydt Sander"
+  },
+  {
+   "date": "2027-01-07",
+   "start": "14:45",
+   "end": "15:45",
+   "key": "it",
+   "room": "DH.z1v01.05",
+   "old": "DB105",
+   "teacher": "Gerits Liesanne"
+  },
+  {
+   "date": "2027-01-07",
+   "start": "16:00",
+   "end": "18:00",
+   "key": "it",
+   "room": "DH.z1v01.05",
+   "old": "DB105",
+   "teacher": "Gerits Liesanne"
+  },
+  {
+   "date": "2027-01-08",
+   "start": "08:30",
+   "end": "10:30",
+   "key": "web",
+   "room": "DH.z1v01.21",
+   "old": "DA104",
+   "teacher": "Beuls Jasper"
+  },
+  {
+   "date": "2027-01-08",
+   "start": "10:45",
+   "end": "12:45",
+   "key": "cs",
+   "room": "DH.z1v01.21",
+   "old": "DA104",
+   "teacher": "De Puydt Sander"
   }
  ]
 }
