@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:38:34.207Z",
+ "updated": "2026-12-21T07:15:46.625Z",
  "extraSubjects": [],
  "changes": [],
  "lessons": [
@@ -1154,6 +1154,26 @@
    "room": "DH.z1v01.21",
    "old": "DA104",
    "teacher": "De Puydt Sander"
+  },
+  {
+   "date": "2027-01-18",
+   "start": "10:45",
+   "end": "12:45",
+   "key": "cs",
+   "room": "DH.z1v01.21",
+   "old": "DA104",
+   "teacher": "Bervoets Wim",
+   "note": "Bloemen Koen"
+  },
+  {
+   "date": "2027-01-19",
+   "start": "13:45",
+   "end": "15:45",
+   "key": "it",
+   "room": "DH.z1v02.12",
+   "old": "DB210",
+   "teacher": "Fuchs Nathalie",
+   "note": "Schreurs Jelle Smets Stany"
   }
  ]
 }
