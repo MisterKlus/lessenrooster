@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:15:50.909Z",
+ "updated": "2026-12-28T08:06:29.434Z",
  "extraSubjects": [],
  "changes": [],
  "lessons": [
@@ -1145,6 +1145,28 @@
    "old": "*On campus",
    "teacher": "Vandormael Wim",
    "note": "Vaardigheidsexamen (50%) planning Blackboard",
+   "exam": true
+  },
+  {
+   "date": "2027-01-25",
+   "start": "08:30",
+   "end": "12:00",
+   "key": "statica",
+   "room": "*On campus",
+   "old": "*On campus",
+   "teacher": "Stouten Ilona",
+   "note": "Gesloten boekexamen (100%)",
+   "exam": true
+  },
+  {
+   "date": "2027-01-29",
+   "start": "08:30",
+   "end": "12:00",
+   "key": "sterkte",
+   "room": "*On campus",
+   "old": "*On campus",
+   "teacher": "Deckers Kristel",
+   "note": "Gesloten boekexamen (40% Theorie  -  60% Oefeningen)",
    "exam": true
   }
  ]
